@@ -2,4 +2,7 @@ Welcome to the GRUPO12-2024-PROYINF wiki!
 
 # Wiki Grupo 12
 
-Los trabajados son los siguiente:
+* ### Objetivos y Criterios de éxito: ###
+
+* Actores relevantes y Diagrama de Contexto
+
