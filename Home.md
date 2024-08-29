@@ -7,4 +7,7 @@
 
 * ### Actores Relevantes y Diagrama de Contexto: ### 
       - Actores Relevantes:
-        Matias Pajarito
+        
+
+* ### Modelo de Dominio: ###
+      - 
