@@ -7,4 +7,4 @@ Welcome to the GRUPO12-2024-PROYINF wiki!
 
 * ### Actores Relevantes y Diagrama de Contexto: ### 
       - Actores Relevantes:
-Matias Pajarito
+        Matias Pajarito
