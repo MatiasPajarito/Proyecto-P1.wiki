@@ -5,11 +5,11 @@
 * ### Objetivos y Criterios de éxito: ###
 
   
-  - % de Ahorro de Dinero a FIA:** Automatizar el proceso para reducir costos.
-  - % de Ahorro de Tiempo al Ministerio:** Optimización de tiempos en la generación y recepción de boletines.
-  - Satisfacción del Cliente Administrativo:** Mejorar la experiencia del cliente administrativo con información precisa y oportuna.
-  - Validación de Fuentes Relevantes:** Validar rápidamente las fuentes relevantes para el tema en cuestión.
-  - Generar Boletines más Rápido:** Acelerar la generación de boletines para los usuarios (lectores).
+  - % de Ahorro de Dinero a FIA: Automatizar el proceso para reducir costos.
+  - % de Ahorro de Tiempo al Ministerio: Optimización de tiempos en la generación y recepción de boletines.
+  - Satisfacción del Cliente Administrativo: Mejorar la experiencia del cliente administrativo con información precisa y oportuna.
+  - Validación de Fuentes Relevantes: Validar rápidamente las fuentes relevantes para el tema en cuestión.
+  - Generar Boletines más Rápido: Acelerar la generación de boletines para los usuarios (lectores).
 
 
 * ### Actores Relevantes: ### 
