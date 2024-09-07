@@ -31,7 +31,7 @@
 * ### Diagrama de Contexto:  ### 
 
 
-![Diagrama de contexto](https://github.com/user-attachments/assets/7303bcfa-7dde-4ce7-b4f4-e4bbd356ff59)
+![Digrama de contexto 1](https://github.com/user-attachments/assets/2c1115ee-920f-4309-8662-065701c3e7a4)
 
 
 * ### Modelo de Dominio: ###
