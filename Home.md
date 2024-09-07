@@ -38,4 +38,6 @@
 
 
       
-![Modelo de Dominio](https://github.com/user-attachments/assets/c5ae4ed3-51cd-407d-9abb-3d117c330189)
+![Modelo de Dominio (1)](https://github.com/user-attachments/assets/5151b18d-b839-4756-9eff-df779a971bf3)
+
+
