@@ -3,7 +3,14 @@
 # Wiki Grupo 12
 
 * ### Objetivos y Criterios de éxito: ###
-      - Objetivos
+
+  
+  - % de Ahorro de Dinero a FIA:** Automatizar el proceso para reducir costos.
+  - % de Ahorro de Tiempo al Ministerio:** Optimización de tiempos en la generación y recepción de boletines.
+  - Satisfacción del Cliente Administrativo:** Mejorar la experiencia del cliente administrativo con información precisa y oportuna.
+  - Validación de Fuentes Relevantes:** Validar rápidamente las fuentes relevantes para el tema en cuestión.
+  - Generar Boletines más Rápido:** Acelerar la generación de boletines para los usuarios (lectores).
+
 
 * ### Actores Relevantes: ### 
       
@@ -13,9 +20,9 @@
     - Clientes Públicos: Usuarios que acceden y descargan los boletines generados.
 
   - Agentes Internos:
-    - Equipo de Trabajo FIA:** Grupo encargado de gestionar la información y generar boletines.
-    - Algoritmo IA: Filtrado de Fuentes:** Sistema de IA que procesa y selecciona las fuentes de información más relevantes.
-    - Algoritmo IA: Generación de Boletines:** Herramienta de IA que ayuda a la creación automática de boletines basados en los datos filtrados.
+    - Equipo de Trabajo FIA: Grupo encargado de gestionar la información y generar boletines.
+    - Algoritmo IA: Filtrado de Fuentes: Sistema de IA que procesa y selecciona las fuentes de información más relevantes.
+    - Algoritmo IA: Generación de Boletines: Herramienta de IA que ayuda a la creación automática de boletines basados en los datos filtrados.
 
 
 
