@@ -30,7 +30,8 @@
 
 * ### Diagrama de Contexto:  ### 
 
-![Diagrama de contexto](https://github.com/user-attachments/assets/edf7b766-304c-4f9c-829d-58520174df6c)
+
+![Diagrama de contexto](https://github.com/user-attachments/assets/7303bcfa-7dde-4ce7-b4f4-e4bbd356ff59)
 
 
 * ### Modelo de Dominio: ###
