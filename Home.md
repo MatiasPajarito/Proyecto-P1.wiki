@@ -5,9 +5,29 @@
 * ### Objetivos y Criterios de éxito: ###
       - Objetivos
 
-* ### Actores Relevantes y Diagrama de Contexto: ### 
-      - Actores Relevantes:
-        
+* ### Actores Relevantes: ### 
+      
+  - Agentes Externos:
+    - Ministerio de Agricultura: Principal solicitante de los boletines generados por el equipo FIA.
+    - **Variedad de Fuentes:** Diversos orígenes de datos que proporcionan la información necesaria para los boletines.
+    - **Clientes Públicos:** Usuarios que acceden y descargan los boletines generados.
+
+  - **Agentes Internos:**
+    - **Equipo de Trabajo FIA:** Grupo encargado de gestionar la información y generar boletines.
+    - **Algoritmo IA: Filtrado de Fuentes:** Sistema de IA que procesa y selecciona las fuentes de información más relevantes.
+    - **Algoritmo IA: Generación de Boletines:** Herramienta de IA que ayuda a la creación automática de boletines basados en los datos filtrados.
+
+
+
+ 
+
+* ### Diagrama de Contexto:  ### 
+
+![Diagrama de contexto](https://github.com/user-attachments/assets/edf7b766-304c-4f9c-829d-58520174df6c)
+
 
 * ### Modelo de Dominio: ###
-      - 
+
+![Modelo de dominio ](https://github.com/user-attachments/assets/0cf3576b-1617-4e20-80d6-71a42708f09d)
+
+      
