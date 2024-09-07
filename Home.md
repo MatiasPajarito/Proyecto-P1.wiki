@@ -9,13 +9,13 @@
       
   - Agentes Externos:
     - Ministerio de Agricultura: Principal solicitante de los boletines generados por el equipo FIA.
-    - **Variedad de Fuentes:** Diversos orígenes de datos que proporcionan la información necesaria para los boletines.
-    - **Clientes Públicos:** Usuarios que acceden y descargan los boletines generados.
+    - Variedad de Fuentes: Diversos orígenes de datos que proporcionan la información necesaria para los boletines.
+    - Clientes Públicos: Usuarios que acceden y descargan los boletines generados.
 
-  - **Agentes Internos:**
-    - **Equipo de Trabajo FIA:** Grupo encargado de gestionar la información y generar boletines.
-    - **Algoritmo IA: Filtrado de Fuentes:** Sistema de IA que procesa y selecciona las fuentes de información más relevantes.
-    - **Algoritmo IA: Generación de Boletines:** Herramienta de IA que ayuda a la creación automática de boletines basados en los datos filtrados.
+  - Agentes Internos:
+    - Equipo de Trabajo FIA:** Grupo encargado de gestionar la información y generar boletines.
+    - Algoritmo IA: Filtrado de Fuentes:** Sistema de IA que procesa y selecciona las fuentes de información más relevantes.
+    - Algoritmo IA: Generación de Boletines:** Herramienta de IA que ayuda a la creación automática de boletines basados en los datos filtrados.
 
 
 
