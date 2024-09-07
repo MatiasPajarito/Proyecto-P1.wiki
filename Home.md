@@ -35,6 +35,7 @@
 
 * ### Modelo de Dominio: ###
 
-![Modelo de dominio ](https://github.com/user-attachments/assets/0cf3576b-1617-4e20-80d6-71a42708f09d)
+
 
       
+![Modelo de Dominio](https://github.com/user-attachments/assets/c5ae4ed3-51cd-407d-9abb-3d117c330189)
