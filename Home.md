@@ -4,9 +4,9 @@ Documentacion GRUPO12-2024-PROYINF
 
 ### Objetivos y Criterios de éxito: ###
 
-  - Porcentaje % de Ahorro de Dinero: Reduccion via automatizacion del costo financiero asociado al actual proceso de generacion de Boletines Ambientales. Al menos 50%.
-  - Porcentaje % de Ahorro de Tiempo: Reduccion via automatizacion del tiempo invertido asociado al actual proceso de generación de Boletines Ambientales. Al menos 50%
-  - Satisfacción del Cliente Administrativo: Resuelve completa y adecuadamente las principales directivas dadas por el Cliente:
+  - Porcentaje % de Ahorro de Dinero: Reduccion via automatizacion del costo financiero asociado al actual proceso de generacion de Boletines Ambientales. Al menos un 50%.
+  - Porcentaje % de Ahorro de Tiempo: Reduccion via automatizacion del tiempo invertido asociado al actual proceso de generación de Boletines Ambientales. Al menos un 50%
+  - Satisfacción del Cliente Administrativo: Resuelve adecuadamente las principales necesidades dadas por el Cliente
      - Optimizacion via automatizacion del proceso de generacion de Boletines Ambientales. Considerado en los dos puntos anteriores.
      - Formato de Boletin amigable, facil de leer y entender para el Publico General.  
      - Facil acceso a la biblioteca de Boletines Ambientales a traves de la pagina web del Gobierno de Chile.
