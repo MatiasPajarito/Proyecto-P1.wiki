@@ -15,18 +15,15 @@
 * ### Actores Relevantes: ### 
       
   - Agentes Externos:
-    - Ministerio de Agricultura: Principal solicitante de los boletines generados por el equipo FIA.
-    - Variedad de Fuentes: Diversos orígenes de datos que proporcionan la información necesaria para los boletines.
-    - Clientes Públicos: Usuarios que acceden y descargan los boletines generados.
+    - Cliente Administrativo: Principal responsable del levantamiento de generacion de Boletines Ambientales equipo FIA.
+    - Variedad de Fuentes: Diversos orígenes de datos que proporcionan la información necesaria para los Boletines.
+    - Clientes Públicos: Usuarios (Publico General) que acceden y descargan los boletines generados.
 
   - Agentes Internos:
     - Equipo de Trabajo FIA: Grupo encargado de gestionar la información y generar boletines.
-    - Algoritmo IA: Filtrado de Fuentes: Sistema de IA que procesa y selecciona las fuentes de información más relevantes.
-    - Algoritmo IA: Generación de Boletines: Herramienta de IA que ayuda a la creación automática de boletines basados en los datos filtrados.
+    - Algoritmo Seleccion y Filtrado de Fuentes: Herramienta automatizada que procesa y selecciona las fuentes de información más relevantes.
+    - Algoritmo Generacion de Boletin: Herramienta automatizada que ensambla el Boletin solicitado utilizando su plantilla y las fuentes escogidas.
 
-
-
- 
 
 * ### Diagrama de Contexto:  ### 
 
@@ -37,8 +34,6 @@
 * ### Modelo de Dominio: ###
 
 
-
-      
 ![Modelo de Dominio (1)](https://github.com/user-attachments/assets/5151b18d-b839-4756-9eff-df779a971bf3)
 
 
