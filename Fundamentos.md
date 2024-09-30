@@ -28,13 +28,6 @@ Atiende y resuelve Mejorar la experiencia del cliente administrativo con informa
     - Algoritmo Generacion de Boletin: Herramienta automatizada que ensambla el Boletin solicitado utilizando su plantilla y las fuentes escogidas.
 
 
-* ### Diagrama de Contexto:  ### 
-![Digrama de contexto 1](https://github.com/user-attachments/assets/2c1115ee-920f-4309-8662-065701c3e7a4)
 
-
-
-
-* ### Modelo de Dominio: ###
-![Modelo de Dominio 1](https://github.com/user-attachments/assets/5151b18d-b839-4756-9eff-df779a971bf3)
 
 
