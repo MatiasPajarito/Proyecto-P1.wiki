@@ -2,7 +2,7 @@
 
 # Wiki Grupo 12
 
-* ### Objetivos y Criterios de éxito: ###
+### Objetivos y Criterios de éxito: ###
 
   
   - Porcentaje de Ahorro de Dinero a FIA: Automatizar el proceso para reducir costos.
