@@ -1,15 +1,13 @@
-**Welcome to the GRUPO12-2024-PROYINF wiki!
+Documentacion GRUPO12-2024-PROYINF
 
 # Wiki Grupo 12
 
 ### Objetivos y Criterios de éxito: ###
 
-  
-  - Porcentaje de Ahorro de Dinero a FIA: Automatizar el proceso para reducir costos.
-  - Porcentaje de Ahorro de Tiempo al Ministerio: Optimización de tiempos en la generación y recepción de boletines.
-  - Satisfacción del Cliente Administrativo: Mejorar la experiencia del cliente administrativo con información precisa y oportuna.
+  - Porcentaje % de Ahorro de Dinero: Optimizar via automatizacion el proceso actual de generacion de Boletines Ambientales.
+  - Porcentaje % de Ahorro de Tiempo: Optimizar via automatizacion el tiempo actualmente invertido en la generación de Boletines Ambientales.
   - Validación de Fuentes Relevantes: Validar rápidamente las fuentes relevantes para el tema en cuestión.
-  - Generar Boletines más Rápido: Acelerar la generación de boletines para los usuarios (lectores).
+  - Satisfacción del Cliente Administrativo: Atiende y resuelve Mejorar la experiencia del cliente administrativo con información precisa y oportuna.
 
 
 * ### Actores Relevantes: ### 
@@ -26,16 +24,12 @@
 
 
 * ### Diagrama de Contexto:  ### 
-
-
 ![Digrama de contexto 1](https://github.com/user-attachments/assets/2c1115ee-920f-4309-8662-065701c3e7a4)
 
 
 
 
 * ### Modelo de Dominio: ###
-
-
-![Modelo de Dominio (1)](https://github.com/user-attachments/assets/5151b18d-b839-4756-9eff-df779a971bf3)
+![Modelo de Dominio 1](https://github.com/user-attachments/assets/5151b18d-b839-4756-9eff-df779a971bf3)
 
 
