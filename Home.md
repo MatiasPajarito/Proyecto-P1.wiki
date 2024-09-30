@@ -31,6 +31,8 @@
 ![Digrama de contexto 1](https://github.com/user-attachments/assets/2c1115ee-920f-4309-8662-065701c3e7a4)
 
 
+
+
 * ### Modelo de Dominio: ###
 
 
