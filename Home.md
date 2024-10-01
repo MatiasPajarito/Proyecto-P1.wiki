@@ -1,1 +1,1 @@
-### Welcome to the GRUPO12-2024-PROYINF wiki!
+### Bienvenido al Proyecto de Análisis y Diseño de Software 2024-2
