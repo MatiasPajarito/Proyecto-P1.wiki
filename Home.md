@@ -5,7 +5,7 @@
 ### Agentes Externos:
 
 * Cliente Administrativo: Principal responsable del levantamiento de producción de Boletines Ambientales.
-* Clientes Públicos: Usuarios (Publico General) que acceden y descargan los boletines generados.
+* Clientes Públicos: Usuarios (Publico General) que acceden a la página web y descargan los boletines generados.
 
 ### Agentes Internos:
 
