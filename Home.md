@@ -1,5 +1,6 @@
 ### Bienvenido al Proyecto de Análisis y Diseño de Software 2024-2
-##Actores Relevantes:##
+
+ ##-Actores Relevantes:
 Agentes Externos:
 
 Cliente Administrativo: Principal responsable del levantamiento de producción de Boletines Ambientales.
